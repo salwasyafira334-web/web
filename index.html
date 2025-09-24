@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile Salwa Syafira</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: #f4f0f8;
+      color: #4b306a;
+      text-align: center;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: linear-gradient(135deg, #c9a7eb, #e0c3fc);
+      color: white;
+      padding: 2rem;
+      font-size: 2rem;
+      font-weight: bold;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      background: #d6b3f7;
+      padding: 1rem;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #4b306a;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: white;
+    }
+
+    section {
+      padding: 3rem 2rem;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .box {
+      background: white;
+      padding: 2rem;
+      border-radius: 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      margin-bottom: 2rem;
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+
+    .glow {
+      box-shadow: 0 0 20px #b38add;
+    }
+
+    h2 {
+      margin-bottom: 1rem;
+      color: #6a4593;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    ul li {
+      margin: 0.5rem 0;
+    }
+
+    /* Contact Icons */
+    .contact-icons {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      margin-top: 1rem;
+    }
+
+    .contact-icons a {
+      font-size: 2rem;
+      color: #6a4593;
+      transition: 0.3s;
+    }
+
+    .contact-icons a:hover {
+      color: #b38add;
+      filter: drop-shadow(0 0 10px #b38add);
+    }
+
+    .contact-icons svg {
+      width: 40px;
+      height: 40px;
+    }
+
+    /* Animasi smooth saat muncul */
+    .box {
+      opacity: 0;
+      transform: translateY(30px);
+      animation: fadeInUp 1s forwards;
+    }
+
+    @keyframes fadeInUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+  <script>
+    // Efek glow saat dipencet
+    function toggleGlow(id) {
+      document.getElementById(id).classList.toggle("glow");
+    }
+  </script>
+</head>
+<body>
+
+  <header>Profile Salwa Syafira</header>
+
+  <nav>
+    <a href="#about">About Me</a>
+    <a href="#skill">My Skill</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#contact">Contact Me</a>
+  </nav>
+
+  <!-- About Me -->
+  <section id="about">
+    <div class="box" id="aboutBox" onclick="toggleGlow('aboutBox')">
+      <h2>About Me</h2>
+      <p>Saya <b>Salwa Syafira</b>, seorang pelajar di <b>SMK Negeri 7 Batam</b>. 
+      Saya mengambil jurusan <b>Rekayasa Perangkat Lunak</b> dan saat ini duduk di kelas 10.</p>
+    </div>
+  </section>
+
+  <!-- My Skill -->
+  <section id="skill">
+    <div class="box" id="skillBox" onclick="toggleGlow('skillBox')">
+      <h2>My Skill</h2>
+      <p>Saya sedang mempelajari <b>bahasa Inggris</b> untuk meningkatkan kemampuan komunikasi dan pengetahuan saya.</p>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section id="portfolio">
+    <div class="box" id="portfolioBox" onclick="toggleGlow('portfolioBox')">
+      <h2>Portfolio</h2>
+      <ul>
+        <li>🥈 Medali Perak – Bahasa Inggris, Olimpiade Siswa Indonesia 25</li>
+        <li>🥈 Medali Perak – Bahasa Inggris, Gadjah Mada Competition 1</li>
+        <li>🥈 Medali Perak – Bahasa Inggris, Airlangga Short Competition 2024</li>
+        <li>🥉 Medali Perunggu – Bahasa Inggris, Kompetisi Sains Jenius 2.0</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Contact Me -->
+  <section id="contact">
+    <div class="box" id="contactBox" onclick="toggleGlow('contactBox')">
+      <h2>Contact Me</h2>
+      <div class="contact-icons">
+        <!-- Instagram -->
+        <a href="https://instagram.com/slwawa.sya" target="_blank">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="#6a4593" viewBox="0 0 24 24">
+            <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5zm4.25 3.25a5.5 5.5 0 1 1 0 11a5.5 5.5 0 0 1 0-11zm0 1.5a4 4 0 1 0 0 8a4 4 0 0 0 0-8zm5.75-.88a1.13 1.13 0 1 1-2.25 0a1.13 1.13 0 0 1 2.25 0z"/>
+          </svg>
+        </a>
+
+        <!-- WhatsApp -->
+        <a href="https://wa.me/62895336661515" target="_blank">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="#6a4593" viewBox="0 0 24 24">
+            <path d="M20.52 3.48A11.94 11.94 0 0 0 12 0C5.37 0 0 5.37 0 12c0 2.12.55 4.2 1.6 6.02L0 24l6.2-1.58A12 12 0 1 0 20.52 3.48zM12 22a9.94 9.94 0 0 1-5.1-1.38l-.36-.21l-3.68.94l.98-3.59l-.23-.37A9.93 9.93 0 0 1 2 12a10 10 0 1 1 10 10zm5.31-7.44c-.29-.15-1.7-.84-1.96-.93c-.26-.1-.45-.15-.64.15c-.19.29-.74.93-.91 1.12c-.17.19-.34.22-.63.07c-.29-.15-1.22-.45-2.32-1.44c-.86-.77-1.44-1.72-1.61-2.01c-.17-.29-.02-.45.13-.59c.13-.13.29-.34.43-.5c.14-.17.19-.29.29-.48c.1-.19.05-.36-.02-.51c-.07-.15-.64-1.54-.88-2.11c-.23-.56-.47-.49-.64-.5h-.55c-.19 0-.5.07-.76.36c-.26.29-1 1-1 2.43c0 1.43 1.02 2.81 1.16 3c.14.19 2 3.05 4.84 4.28c.68.29 1.21.46 1.62.59c.68.22 1.3.19 1.79.12c.55-.08 1.7-.69 1.94-1.36c.24-.67.24-1.24.17-1.36c-.07-.12-.26-.19-.55-.34z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
